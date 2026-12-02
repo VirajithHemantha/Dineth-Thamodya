@@ -630,7 +630,7 @@ export default function WeddingInvitation() {
                     </h3>
 
                     <p className="text-slate-700">
-                      සරත් හේරත් කුමාර හේරත් මහතාගේ සහ දීපිකා මල්කාන්ති සුබසිංහ මහත්මියගේ ආදරණීය පුත් වන
+                      සරත් කුමාර හේරත් මහතාගේ සහ දීපිකා මල්කාන්ති සුබසිංහ මහත්මියගේ ආදරණීය පුත් වන
                     </p>
                     <h3 className="text-3xl md:text-4xl font-bold text-[#D4AF37] my-2">
                       {INVITATION.couple.groomFull}

@@ -1,19 +1,19 @@
 export const INVITATION = {
   couple: {
     bride: "තමෝද්‍යා",
-    groom: "දිනෙත්",
+    groom: "දිනෝද්",
     brideFull: "තමෝද්‍යා ගුණතිලක",
-    groomFull: "දිනෙත් හේරත්",
+    groomFull: "දිනෝද් හේරත්",
     brideEn: "Thamodya",
     groomEn: "Dineth",
   },
   date: {
     displayNumeric: "11 . 03 . 2027",
     displayLong: "වර්ෂ 2027 ක් වූ මාර්තු මස 11 වන දින",
-    countdownTarget: "2027-03-11T09:30:00+05:30",
+    countdownTarget: "2027-03-11T10:25:00+05:30",
   },
   time: {
-    ceremonyStart: "පෙ.ව. 9:30",
+    ceremonyStart: "පෙ.ව. 10:25",
     ceremonyEnd: "ප.ව. 6:30",
     registration: "පෙ.ව. 10:45",
     welcome: "පෙ.ව. 9:30",
