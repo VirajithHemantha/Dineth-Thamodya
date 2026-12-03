@@ -1,7 +1,7 @@
 /**
  * Google Apps Script Web App for Wedding RSVP
  *
- * Thamodya & Dineth — 11 March 2027
+ * Thamodya & Dinod — 11 March 2027
  *
  * Spreadsheet:
  * https://docs.google.com/spreadsheets/d/1nUA1wXs9Rg4wtekXUHa0k8o8Vozyw30d7YxOd10KzAA/edit

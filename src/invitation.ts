@@ -5,7 +5,7 @@ export const INVITATION = {
     brideFull: "තමෝද්‍යා ගුණතිලක",
     groomFull: "දිනෝද් හේරත්",
     brideEn: "Thamodya",
-    groomEn: "Dineth",
+    groomEn: "Dinod",
   },
   date: {
     displayNumeric: "11 . 03 . 2027",
