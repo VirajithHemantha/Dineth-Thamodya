@@ -4,7 +4,7 @@ import { Sparkles, MapPin, Calendar, Clock, ChevronDown } from "lucide-react";
 
 import { INVITATION, readGuestFromUrl } from "./invitation";
 
-const backgroundMusic = "/handawaka-various-artists.mp3";
+const backgroundMusic = "/jayamangala-gatha.mp3";
 // Paste the Web app URL from Apps Script → Deploy → Manage deployments (ends with /exec)
 const googleScriptUrl =
   "https://script.google.com/macros/s/AKfycbynhGaC7C6f8nB-h23EyuqQakXDsuJJTsVelRmdMzs7DN9KITah1wnQNwUB0VaqbMQ9/exec";
